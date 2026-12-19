@@ -42,8 +42,7 @@ The program has three different flights with 10 rows and 6 seats in each row. GD
 - **reservation.c** - Saves, loads, updates, and deletes reservations.
 - **reservation.h** - Contains structs and function declarations.
 - **Makefile** - Compiles all the files together.
-- **reservations_simple.gdbm** - Stores reservation information and is automatically created when the program runs.
-- **flight_report.txt** - Created when the user generates a flight report.
+
 
 The professor's GDBM starter code and an airline reservation system example were used as references for this project.
 
